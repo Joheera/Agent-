@@ -1,0 +1,5 @@
+{
+  "name": "Agentic AI Time Explorer",
+  "description": "An interactive educational dashboard explaining Agentic AI concepts and featuring a live Time-Telling AI Agent that uses function calling to fetch real-world global times.",
+  "requestFramePermissions": []
+}
